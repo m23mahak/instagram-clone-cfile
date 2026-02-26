@@ -14,7 +14,6 @@ body{
     height:100vh;
 }
 
-/* ---------------- SIDEBAR ---------------- */
 
 .sidebar{
     width:22%;
@@ -65,7 +64,7 @@ body{
     margin-bottom:20px;
 }
 
-/* highlights */
+
 
 .highlights{
     margin-top:15px;
@@ -89,7 +88,7 @@ body{
     cursor:pointer;
 }
 
-/* menu */
+
 
 .menu{
     list-style:none;
@@ -107,7 +106,6 @@ body{
     background:#f2f2f2;
 }
 
-/* ---------------- RIGHT SECTION ---------------- */
 
 .right{
     width:78%;
@@ -115,7 +113,7 @@ body{
     overflow:auto;
 }
 
-/* top nav */
+
 
 .topnav{
     display:flex;
@@ -150,7 +148,7 @@ body{
     background:linear-gradient(90deg,#ff7a18,#ff0066);
 }
 
-/* ---------------- STORIES ---------------- */
+
 
 .bottomnav{
     margin-bottom:30px;
@@ -198,7 +196,7 @@ body{
     width:55px;
     border-radius:50%;
     border:3px solid #ff3e6c;
-    overflow:hidden;   /* VERY IMPORTANT */
+    overflow:hidden;   
     display:flex;
     align-items:center;
     justify-content:center;
@@ -226,7 +224,7 @@ body{
     overflow:hidden;
 }
 
-/* post header */
+
 .post-header{
     display:flex;
     align-items:center;
@@ -250,14 +248,12 @@ body{
     color:gray;
 }
 
-/* post image */
 .post-img{
     width:100%;
     height:300px;
     object-fit:cover;
 }
 
-/* icons */
 .post-actions{
     display:flex;
     gap:15px;
@@ -301,5 +297,5 @@ body{
 }
 
 .menu li:first-child{
-    font-weight:600; /* makes Feed look active */
+    font-weight:600;  
 }
